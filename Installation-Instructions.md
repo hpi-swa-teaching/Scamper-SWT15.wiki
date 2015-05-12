@@ -1,4 +1,3 @@
-# Installation Instructions
 
 1. Download the Squeak image provided by the chair (currently [here](https://www.hpi.uni-potsdam.de/intern/studium/materialien/aktuell.html?tx_simplefilebrowser_pi1%5Bpath%5D=%2Fexport%2Fwww4%2FFG_SoftwareArchitekturen%2FSoftwareEngineering1_V%2FImage&tx_simplefilebrowser_pi1%5Bfile%5D=8991dab14bf2824c175011a14de4ae22))
 
