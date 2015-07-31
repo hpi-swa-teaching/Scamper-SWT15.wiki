@@ -9,6 +9,6 @@ Monticello-Browser -> + Repository -> filetree -> Choose the packages directory 
 
 5. Move the fonts folder out of the repository to Resources/Scamper/ of your Squeak image.
 
-6. In Squeak search for installFonts. The CSSFontFormatter should pop up. Insert "self installFonts" as comment and execute it. Squeak should now import the new fonts.
+6. In Squeak search for installFonts. The CSSFontFormatter should pop up. Insert `self installFonts` as comment and execute it. Squeak should now import the new fonts.
 
 7. Execute `Scamper openOnUrl: 'http://www.google.com'` in your Workspace. Scamper should pop up showing Google.
